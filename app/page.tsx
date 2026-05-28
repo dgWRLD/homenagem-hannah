@@ -10,12 +10,12 @@ export default function Home() {
     {
       photo: "/fotos/2.jpeg",
       quote:
-        "Te amo da cabeça aos pés, cada detalhe faz eu me apaixonar um pouco mais!",
+        "Te amo da cabeça aos pés, cada detalhe seu faz eu me apaixonar um pouco mais!",
     },
     {
       photo: "/fotos/3.jpeg",
       quote:
-        "Esses olhos, esse cabelo, esse sorriso... a garota como você é linda e perfeita!",
+        "Esses olhos, esse cabelo, esse sorriso... ah garota como você é linda e perfeita!",
     },
     {
       photo: "/fotos/4.jpeg",
